@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پیشینه تاریخی بسطام</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+       @font-face {
+    font-family: 'iranyekan';
+    src: url(iranyekan-web/IRANYekanWebMedium.eot) format(eot),
+        url(iranyekan-web/IRANYekanWebMedium.ttf) format(ttf),
+        url(iranyekan-web/IRANYekanWebMedium.woff) format(woff);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: iranyekan, sans-serif;
+    font-style: normal;
+
+}
+        
+        body {
+            background: linear-gradient(135deg, #e6e6e6, #c0c0c0); 
+            color: #333;
+            line-height: 1.6;
+        }
+        
+          body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 50px;
+  background-color: #000;
+}
+.logo {
+    color: #fff;
+}
+.logo h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.logo h1 span {
+  color: #f39c12;
+}
+
+.menu ul {
+  display: flex;
+  list-style: none;
+}
+
+.menu ul li {
+  margin-left: 30px;
+}
+
+.menu ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.1rem;
+  transition: color 0.3s;
+}
+
+.menu ul li a:hover {
+  color: #f39c12;
+}
+
+
+        .information {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background: rgba(255,255,255,0.9);
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            text-align: justify;
+            line-height: 1.8;
+        }
+        
+        .gallery {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+        
+        .gallery-item {
+            position: relative;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        
+        .gallery-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .gallery-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .gallery-caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0,0,0,0.7);
+            color: white;
+            padding: 0.8rem;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+        
+        h1 {
+            text-align: center;
+            margin: 1.5rem 0;
+            color: #2c3e50;
+        }
+        .black-footer {
+    background-color: #000;
+    color: #fff;
+    padding: 40px 0 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-logo, .footer-links, .footer-contact, .footer-social {
+    flex: 1;
+    min-width: 250px;
+    margin-bottom: 30px;
+    padding: 0 15px;
+}
+
+.footer-logo img {
+    width: 100px;
+    margin-bottom: 15px;
+}
+
+.footer-logo p {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.footer-links h3, .footer-contact h3, .footer-social h3 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+}
+.footer-links ul, .footer-contact ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li, .footer-contact li {
+    margin-bottom: 10px;
+}
+
+.footer-links a, .footer-contact li {
+    color: #ddd;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: #ff6b6b;
+}
+
+.footer-links i, .footer-contact i {
+    margin-left: 8px;
+    width: 20px;
+    text-align: center;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a {
+    color: #fff;
+    font-size: 20px;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: #ff6b6b;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #333;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #aaa;
+}
+
+/* آیکون‌های فونت آوسام */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css');
+    </style>
+</head>
+
+<body>
+   <header>
+      <nav>
+       <div class="logo">
+                <i class="fas fa-landmark"></i>
+                <span>پیشینه بسطام</span>
+            </div>
+        <div class="menu">
+          <ul>
+            <li><a href="baaaassi.html">خانه</a></li>
+            <li><a href="Tourism.html">گردشگری</a></li>
+            <li><a href="history.html">پیشینه</a></li>
+            <li><a href="People.html">مردم</a></li>
+            <li><a href="weather.html">آب و هوا</a></li>
+            
+          </ul>
+        </div>
+        <div class="logo">
+          <h1>
+            <span>B</span>astam
+            <i class="fas fa-moon"></i>
+          </h1>
+        </div>
+      </nav>
+    
+    </header>
+</body>
+</html>
+
+    <main>
+        <div class="information">
+            <h1>تاریخچه بسطام</h1>
+            <p>
+                تاریخ این شهر به قبل از ورود اسلام به ایران مشخص نیست. بنابر یک روایت
+                حاکم خراسان در زمان خسروپرویز که نام وی «بسطام نام» بود، این شهر را
+                بنا گذاشته است. با توجه به این روایت این شهر را باید شهرهای تأسیس‌شده
+                در دوران شاپور دوم ساسانی دانست. در دورهٔ عباسیان، این شهر دومین شهر
+                ایالت قومس و تالی دامغان بود و پس از حملهٔ مغول رو به انحطاط رفت. آثار
+                معروف آن از تپه معروف سنگ چخماق در شمال بسطام دیرینگی این شهر را به
+                نمایش می‌گذارد. در گذشته رشته قنات‌های بسیاری در این شهرجاری بوده که
+                تماماً دارای آبی گوارا و شیرین بود و در حال حاضر قنواتی مانند قنات
+                صادق‌خان که قدمت آن به حدود بیش از ۵۰۰ سال می‌رسد هنوز از اهمیت بسیاری
+                برخوردار است و آب شیرین آن در تابستان بسیار سرد و در زمستان گرم است.
+                گستهم= بسطام: گستهم در اوستا برابر است با منشور و نیز پهلوانی در
+                شاهنامه که در زبان تازی بسطام شده است و نام شهری در استان سمنان
+                می‌باشد.
+            </p>
+        </div>
+
+        <div class="gallery">
+            <div class="gallery-item">
+                <img src="imag/s.jpg" alt="تپه سنگ چخماق" class="gallery-img">
+                <div class="gallery-caption">تپه سنگ چخماق - پیشینه 7000 ساله</div>
+            </div>
+            
+            <div class="gallery-item">
+                <img src="imag/images.jpeg" alt="قنات صادق خان" class="gallery-img">
+                <div class="gallery-caption">قنات صادق خان - 500 سال قدمت</div>
+            </div>
+            
+            <div class="gallery-item">
+                <img src="imag/pic2.jpg" alt=" برج کاشانه" class="gallery-img">
+                <div class="gallery-caption">   برج کاشانه  در بسطام</div>
+            </div>
+            
+            <div class="gallery-item">
+                <img src="imag/images (2).jpeg" alt=" بایزیدبسطامی" class="gallery-img">
+                <div class="gallery-caption"> بایزیدبسطامی عارف و شاعر و استاد نوه ی امام جعفر صادق   </div>
+            </div>
+        </div>
+    </main>
+       <footer class="black-footer">
+    <div class="footer-content">
+        <div class="footer-links">
+            <h3>دسترسی سریع</h3>
+            <ul>
+                <li><a href="baaaassi.html"><i class="fas fa-home"></i> خانه </a></li>
+                <li><a href="Tourism.html"><i class="fas fa-map-marked-alt"></i> گردشگری</a></li>
+                <li><a href="history.html"><i class="fas fa-landmark"></i> پیشینه</a></li>
+                 <li><a href="People.html"><i class="fas fa-users"></i> مردم</a></li>
+                <li><a href="weather.html"><i class="fas fa-cloud-sun"></i> اب و هوا</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer-contact">
+            <h3>تماس با ما</h3>
+            <ul>
+                <li><i class="fas fa-map-marker-alt"></i> آدرس: تهران، خیابان نمونه</li>
+                <li><i class="fas fa-phone"></i> تلفن: ۰۲۱-۱۲۳۴۵۶۷</li>
+            </ul>
+        </div>
+        
+        <div class="footer-social">
+            <h3>شبکه‌های اجتماعی</h3>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-telegram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

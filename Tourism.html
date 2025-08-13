@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جاذبه های گردشگری بسطام</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+       @font-face {
+    font-family: 'iranyekan';
+    src: url(iranyekan-web/IRANYekanWebMedium.eot) format(eot),
+        url(iranyekan-web/IRANYekanWebMedium.ttf) format(ttf),
+        url(iranyekan-web/IRANYekanWebMedium.woff) format(woff);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: iranyekan, sans-serif;
+    font-style: normal;
+
+}
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+  
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: #000;
+}
+.logo {
+    color: #fff;
+}
+.logo h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.logo h1 span {
+  color: #f39c12;
+}
+
+.menu ul {
+  display: flex;
+  list-style: none;
+}
+
+.menu ul li {
+  margin-left: 30px;
+}
+
+.menu ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.1rem;
+  transition: color 0.3s;
+}
+
+.menu ul li a:hover {
+  color: #f39c12;
+}
+
+
+        
+        .information {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+        }
+        
+        .about-info {
+            background: white;
+            width: 48%;
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        
+        .about-info h3 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #f1c40f;
+        }
+        
+        .gallery {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+        
+        .gallery-item {
+            position: relative;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        
+        .gallery-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .gallery-img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .gallery-caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0,0,0,0.7);
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+        
+        hr {
+            border: none;
+            height: 1px;
+            background: #eee;
+            margin: 1rem 0;
+        }
+        
+        ul {
+            padding-right: 1.5rem;
+            margin-top: 1rem;
+        }
+        
+        li {
+            margin-bottom: 0.5rem;
+        }
+        .black-footer {
+    background-color: #000;
+    color: #fff;
+    padding: 40px 0 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-logo, .footer-links, .footer-contact, .footer-social {
+    flex: 1;
+    min-width: 250px;
+    margin-bottom: 30px;
+    padding: 0 15px;
+}
+
+.footer-logo img {
+    width: 100px;
+    margin-bottom: 15px;
+}
+
+.footer-logo p {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.footer-links h3, .footer-contact h3, .footer-social h3 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+}
+
+.footer-links ul, .footer-contact ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li, .footer-contact li {
+    margin-bottom: 10px;
+}
+
+.footer-links a, .footer-contact li {
+    color: #ddd;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: #ff6b6b;
+}
+
+.footer-links i, .footer-contact i {
+    margin-left: 8px;
+    width: 20px;
+    text-align: center;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a {
+    color: #fff;
+    font-size: 20px;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: #ff6b6b;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #333;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #aaa;
+}
+
+/* آیکون‌های فونت آوسام */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css');
+    </style>
+</head>
+<body>
+    <header>
+      <nav>
+       <div class="logo">
+                <i class="fas fa-map-marked-alt"></i>
+                <span>گردشگری بسطام</span>
+            </div>
+        <div class="menu">
+          <ul>
+            <li><a href="baaaassi.html">خانه</a></li>
+            <li><a href="Tourism.html">گردشگری</a></li>
+            <li><a href="history.html">پیشینه</a></li>
+            <li><a href="People.html">مردم</a></li>
+            <li><a href="weather.html">آب و هوا</a></li>
+            
+          </ul>
+        </div>
+        <div class="logo">
+          <h1>
+            <span>B</span>astam
+            <i class="fas fa-moon"></i>
+          </h1>
+        </div>
+      </nav>
+    
+    </header>
+    <main>
+        <div class="information">
+            <div class="about-info">
+                <h3>جاذبه های طبیعی</h3>
+                <hr>
+                <p>
+                    دشت بسطام با محصور بودن در میان کوه‌های تپال، بدشت و سیاه کوه،
+                    منطقه‌ای خوش آب و هوا با باغات سرسبز است. چشمه‌ساران و قنوات
+                    متعدد، طبیعتی بی‌نظیر خلق کرده‌اند.
+                </p>
+                <ul>
+                    <li>جنگل ابر - یکی از زیباترین جنگل‌های ایران</li>
+                    <li>جنگل اولنگ - طبیعتی بکر و دست‌نخورده</li>
+                    <li>پناهگاه حیات‌وحش خوش ییلاق</li>
+                    <li>منطقه تفریحی قطری</li>
+                    <li>پارک سر آسیاب بسطام</li>
+                </ul>
+            </div>
+
+            <div class="about-info">
+                <h3>جاذبه های تاریخی</h3>
+                <hr>
+                <p>
+                    بسطام با پیشینه‌ای هفت هزار ساله، گنجینه‌ای از آثار تاریخی
+                    ارزشمند را در خود جای داده است. معماری منحصربه‌فرد این بناها
+                    نشان‌دهنده فرهنگ غنی اسلامی است.
+                </p>
+                <ul>
+                    <li>آرامگاه بایزید بسطامی - عارف نامی</li>
+                    <li>مسجد شیخ بسطامی - از قدیمی‌ترین مساجد ایران</li>
+                    <li>صومعه بایزید - معماری بی‌نظیر دوره اسلامی</li>
+                    <li>آرامگاه آل کرت</li>
+                    <li>مدرسه شاهرخی - از مدارس تاریخی منطقه</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="gallery">
+            <div class="gallery-item">
+                <img src="imag/5.jpeg" alt="جنگل ابر" class="gallery-img">
+                <div class="gallery-caption">جنگل ابر - یکی از زیباترین نقاط ایران</div>
+            </div>
+            
+            <div class="gallery-item">
+                <img src="imag/p.png" alt=" کورو بسطام" class="gallery-img">
+                <div class="gallery-caption">  سرکرو بسطام -چشمه آب های شیرین</div>
+            </div>
+            
+            <div class="gallery-item">
+                <img src="imag/20863818.jpg" alt="پارک سر آسیاب" class="gallery-img">
+                <div class="gallery-caption">پارک سر آسیاب بسطام</div>
+            </div>
+            
+            <div class="gallery-item">
+                <img src="imag/1ffaed1c_0000.jpg" alt="جنگل اولنگ" class="gallery-img">
+                <div class="gallery-caption">جنگل اولنگ - طبیعتی بکر</div>
+            </div>
+            
+            <div class="gallery-item">
+                <img src="imag/ttt.jpeg" alt=" ابشار ابرسج " class="gallery-img">
+                <div class="gallery-caption"> آبشار ابرسج - زیباترین ابشار </div>
+            </div>
+            
+            <div class="gallery-item">
+                <img src="imag/attraction-1607979495.jpg" alt="منطقه قطری" class="gallery-img">
+                <div class="gallery-caption">منطقه تفریحی قطری</div>
+            </div>
+        </div>
+    </main>
+     <footer class="black-footer">
+    <div class="footer-content">
+        <div class="footer-links">
+            <h3>دسترسی سریع</h3>
+            <ul>
+                <li><a href="baaaassi.html"><i class="fas fa-home"></i> خانه </a></li>
+                <li><a href="Tourism.html"><i class="fas fa-map-marked-alt"></i> گردشگری</a></li>
+                <li><a href="history.html"><i class="fas fa-landmark"></i> پیشینه</a></li>
+                 <li><a href="People.html"><i class="fas fa-users"></i> مردم</a></li>
+                <li><a href="weather.html"><i class="fas fa-cloud-sun"></i> اب و هوا</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer-contact">
+            <h3>تماس با ما</h3>
+            <ul>
+                <li><i class="fas fa-map-marker-alt"></i> آدرس: تهران، خیابان نمونه</li>
+                <li><i class="fas fa-phone"></i> تلفن: ۰۲۱-۱۲۳۴۵۶۷</li>
+            </ul>
+        </div>
+        
+        <div class="footer-social">
+            <h3>شبکه‌های اجتماعی</h3>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-telegram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
